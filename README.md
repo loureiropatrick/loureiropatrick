@@ -2,7 +2,7 @@
 
 ### 📊 Data Analyst | BI | Python | SQL | Power BI | Looker Studio
 
-Sou **Analista de Dados / BI**, formado em **Ciência da Computação pela UNISUAM** e atualmente cursando **Pós-graduação em Análise de Dados**.
+Sou **Analista de Dados / BI**, formado em **Ciência da Computação pela UNISUAM** e com **Pós-graduação em Análise de Dados concluída**.
 
 Tenho experiência profissional com análise de dados, desenvolvimento de dashboards, automação de processos, criação de indicadores gerenciais e integração entre sistemas.
 
@@ -13,7 +13,7 @@ Meu foco é transformar dados em informações claras, automatizar processos man
 ## 👨‍💻 Sobre mim
 
 - 🎓 Bacharel em **Ciência da Computação**
-- 📚 Pós-graduação em **Análise de Dados** em andamento
+- 📚 Pós-graduação em **Análise de Dados** concluída
 - 📊 Experiência com **Data Analytics, Business Intelligence e automações**
 - 🐍 Desenvolvimento de análises e automações utilizando **Python**
 - 🗄️ Experiência com bancos de dados e consultas utilizando **SQL**
